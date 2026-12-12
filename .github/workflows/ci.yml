@@ -83,6 +83,7 @@ jobs:
       id-token: write
       attestations: write
     with:
+      enable-cache: true
       manifest: .github/images.json
       publish: false
       version-file: pyproject.toml
